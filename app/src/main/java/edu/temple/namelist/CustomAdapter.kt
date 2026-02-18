@@ -8,14 +8,14 @@ import android.widget.TextView
 
 class CustomAdapter(private val names: List<String>, private val context: Context) : BaseAdapter() {
 
-    // How many items are in the collection
+
     override fun getCount(): Int = names.size
 
     override fun getItem(position: Int): Any = names[position]
 
     override fun getItemId(position: Int): Long = position.toLong()
 
-    // Return a view associated with an item in the collection
+
     override fun getView(
         position: Int,
         convertView: View?,
